@@ -28,10 +28,10 @@
 "Mod+Shift+Right"     = "column-move-right"
 "Mod+Shift+Up"        = "window-move-up"
 "Mod+Shift+Down"      = "window-move-down"
-"Mod+WheelDown"       = { action = "workspace-next", repeat = false }
-"Mod+WheelUp"         = { action = "workspace-previous", repeat = false }
-"Mod+Shift+WheelDown" = { action = "column-move-to-workspace-next", repeat = false }
-"Mod+Shift+WheelUp"   = { action = "column-move-to-workspace-previous", repeat = false }
+"Mod+WheelDown"       = { action = "workspace-next", repeat = false, cooldown_ms = 100 }
+"Mod+WheelUp"         = { action = "workspace-previous", repeat = false, cooldown_ms = 100 }
+"Mod+Shift+WheelDown" = { action = "column-move-to-workspace-next", repeat = false, cooldown_ms = 100 }
+"Mod+Shift+WheelUp"   = { action = "column-move-to-workspace-previous", repeat = false, cooldown_ms = 100 }
 # Workspace switching
 "Mod+1"       = "workspace-switch:1"
 "Mod+2"       = "workspace-switch:2"

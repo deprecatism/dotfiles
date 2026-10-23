@@ -1,0 +1,8 @@
+binds {
+    Mod+V {
+        toggle-window-floating
+    }
+    Mod+F {
+        fullscreen-window
+    }
+}

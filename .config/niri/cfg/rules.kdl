@@ -1,14 +1,10 @@
 window-rule {
-    // Rounded corners for a modern look.
-    geometry-corner-radius 20
-    // Clips window contents to the rounded corner boundaries.
+    geometry-corner-radius 15
     clip-to-geometry true
     background-effect {
         blur true
-        xray true
     }
 }
-// Floating Noctalia settings window.
 window-rule {
     match app-id="dev.noctalia.Noctalia"
     open-floating true
@@ -20,8 +16,5 @@ window-rule {
     }
 }
 debug {
-    // Allows notification actions and window activation from Noctalia.
     honor-xdg-activation-with-invalid-serial
 }
-
-

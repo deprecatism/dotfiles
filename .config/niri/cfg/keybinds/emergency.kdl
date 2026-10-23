@@ -1,0 +1,5 @@
+binds {
+    Mod+ESCAPE allow-inhibiting=false {
+        toggle-keyboard-shortcuts-inhibit
+    }
+}

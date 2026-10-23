@@ -1,0 +1,11 @@
+binds {
+    Mod+Z {
+        spawn-sh "noctalia msg screenshot-region"
+    }
+    Mod+Alt+Z {
+        spawn-sh "noctalia msg screenshot-fullscreen"
+    }
+    Mod+Shift+Z {
+        screenshot-window
+    }
+}

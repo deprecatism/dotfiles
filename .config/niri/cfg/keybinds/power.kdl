@@ -1,0 +1,8 @@
+binds {
+    CTRL+ALT+Delete {
+        quit
+    }
+    Mod+Shift+P {
+        power-off-monitors
+    }
+}

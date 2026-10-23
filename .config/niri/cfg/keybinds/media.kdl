@@ -1,0 +1,23 @@
+binds {
+    XF86AudioRaiseVolume allow-when-locked=true {
+        spawn-sh "amixer set Master 1%+"
+    }
+    XF86AudioLowerVolume allow-when-locked=true {
+        spawn-sh "amixer set Master 1%-"
+    }
+    XF86AudioMute allow-when-locked=true {
+        spawn-sh "amixer set Master toggle"
+    }
+    XF86AudioNext allow-when-locked=true {
+        spawn-sh "playerctl next"
+    }
+    XF86AudioPrev allow-when-locked=true {
+        spawn-sh "playerctl previous"
+    }
+    XF86AudioPlay allow-when-locked=true {
+        spawn-sh "playerctl play"
+    }
+    XF86AudioPause allow-when-locked=true {
+        spawn-sh "playerctl pause"
+    }
+}

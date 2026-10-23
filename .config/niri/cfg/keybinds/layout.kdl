@@ -1,0 +1,17 @@
+binds {
+    Mod+Shift+F {
+        expand-column-to-available-width
+    }
+    Mod+Alt+Left {
+        set-column-width "-10%"
+    }
+    Mod+Alt+Right {
+        set-column-width "+10%"
+    }
+    Mod+Alt+Up {
+        set-window-height "-10%"
+    }
+    Mod+Alt+Down {
+        set-window-height "+10%"
+    }
+}

@@ -1,0 +1,20 @@
+binds {
+    Mod+Q {
+        spawn "kitty"
+    }
+    Mod+W {
+        spawn "brave-origin"
+    }
+    Mod+E {
+        spawn "kitty" "yazi"
+    }
+    XF86Mail {
+        spawn "thunderbird"
+    }
+    XF86Launch1 {
+        spawn "rog-control-center"
+    }
+    Mod+R {
+        spawn-sh "noctalia msg panel-toggle launcher"
+    }
+}

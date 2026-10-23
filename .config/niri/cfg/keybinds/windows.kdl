@@ -1,0 +1,32 @@
+binds {
+    Mod+C {
+        close-window
+    }
+    Mod+Left {
+        focus-column-left
+    }
+    Mod+Right {
+        focus-column-right
+    }
+    Mod+Up {
+        focus-window-up
+    }
+    Mod+Down {
+        focus-window-down
+    }
+    Mod+Shift+Left {
+        move-column-left
+    }
+    Mod+Shift+Right {
+        move-column-right
+    }
+    Mod+Shift+UP {
+        move-window-up
+    }
+    Mod+Shift+Down {
+        move-window-down
+    }
+    Alt+Tab {
+        spawn-sh "noctalia msg window-switcher"
+    }
+}

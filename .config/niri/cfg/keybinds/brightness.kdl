@@ -1,0 +1,8 @@
+binds {
+    XF86MonBrightnessUp allow-when-locked=true {
+        spawn-sh "brightnessctl set 1%+"
+    }
+    XF86MonBrightnessDown allow-when-locked=true {
+        spawn-sh "brightnessctl set 1%-"
+    }
+}

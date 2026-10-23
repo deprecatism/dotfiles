@@ -1,5 +1,5 @@
 layout {
-    gaps 10
+    gaps 5
     center-focused-column "always"
     border {
         off
@@ -9,12 +9,10 @@ layout {
     }
     background-color "transparent"
     default-column-width {
-        proportion 0.95
+        proportion 0.975
     }
 }
-// Set the regular wallpaper on the backdrop.
 layer-rule {
     match namespace="^noctalia-wallpaper*"
     place-within-backdrop true
 }
-

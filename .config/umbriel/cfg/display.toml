@@ -1,6 +1,7 @@
 [output."eDP-1"]
-scale = 1.5
-vrr   = "always"
+scale          = 1.5
+vrr            = "always"
+workspace_axis = "vertical"
 
 [output."HEADLESS-1"]
 mode  = "2400x1080@90"

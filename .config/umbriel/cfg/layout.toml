@@ -3,9 +3,8 @@ mode = "scrolling"
 gap  = 10
 
 [layout.scrolling]
-direction              = "horizontal"
-center_focused         = true
-default_width_fraction = 0.95
+center_focused          = "always"
+default_extent_fraction = 0.95
 
 [appearance]
 prefer_no_csd      = true

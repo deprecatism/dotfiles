@@ -1,5 +1,3 @@
-spawn-sh-at-startup "noctalia"
-// It really... should be started at first
 include "./cfg/autostart.kdl"
 include "./cfg/keybinds/init.kdl"
 include "./cfg/input.kdl"
@@ -8,3 +6,5 @@ include "./cfg/layout.kdl"
 include "./cfg/rules.kdl"
 include "./cfg/misc.kdl"
 include "./noctalia.kdl"
+
+spawn-sh-at-startup "noctalia"

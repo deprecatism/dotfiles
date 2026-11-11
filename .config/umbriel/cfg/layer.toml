@@ -1,5 +1,8 @@
 [[window_rule]]
-match.app_id     = "dev.noctalia.Noctalia"
+blur = true
+
+[[window_rule]]
+match.app_id = "dev.noctalia.Noctalia"
 default_floating = true
-default_width    = 1080
-default_height   = 920
+default_width = 1080
+default_height = 920

@@ -1,20 +1,38 @@
 [layout]
 mode = "scrolling"
-gap  = 10
+gap = 5
 
 [layout.scrolling]
-center_focused          = "always"
-default_extent_fraction = 0.95
+center_focused = "always"
+default_extent_fraction = 0.975
 
 [appearance]
-prefer_no_csd      = true
-border_width       = 0
+prefer_no_csd = true
+border_width = 0
 outer_border_width = 0
-corner_radius      = 20
-drag_opacity       = 1
+corner_radius = 15
+drag_opacity = 1
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 2
+radius = 5
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
+
+[appearance.shadow]
+enabled = false
 
 [overview]
-zoom                = 0.5
-background_blur     = true
+zoom = 0.5
+background_blur = true
 workspace_wallpaper = false
-shortcuts           = false
+shortcuts = false
+
+[colors.overview]
+background_tint = "#00000000"
+workspace_background = "#00000000"
+badge = "#00000000"

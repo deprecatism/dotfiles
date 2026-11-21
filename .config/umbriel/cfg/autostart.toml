@@ -1,2 +1,2 @@
 [general]
-autostart = ["noctalia"]
+autostart = ["DRI_PRIME=1 noctalia"]

@@ -24,10 +24,10 @@
 "Mod+Shift+Right" = "column-move-right"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Down" = "window-move-down"
-"Mod+WheelDown" = { action = "workspace-next", repeat = false, cooldown_ms = 100 }
-"Mod+WheelUp" = { action = "workspace-previous", repeat = false, cooldown_ms = 100 }
-"Mod+Shift+WheelDown" = { action = "column-move-to-workspace-next", repeat = false, cooldown_ms = 100 }
-"Mod+Shift+WheelUp" = { action = "column-move-to-workspace-previous", repeat = false, cooldown_ms = 100 }
+"Mod+WheelDown" = { action = "workspace-next", repeat = false, cooldown_ms = 250 }
+"Mod+WheelUp" = { action = "workspace-previous", repeat = false, cooldown_ms = 250 }
+"Mod+Shift+WheelDown" = { action = "column-move-to-workspace-next", repeat = false, cooldown_ms = 250 }
+"Mod+Shift+WheelUp" = { action = "column-move-to-workspace-previous", repeat = false, cooldown_ms = 250 }
 "Mod+1" = "workspace-switch 1"
 "Mod+2" = "workspace-switch 2"
 "Mod+3" = "workspace-switch 3"
@@ -50,10 +50,10 @@
 "Mod+MouseRight" = "layout-scroll-drag"
 "Mod+Shift+F" = "window-toggle-maximize"
 "Mod+Shift+C" = "column-center"
-"Mod+Alt+Left" = "window-modify-width-right -0.1"
-"Mod+Alt+Right" = "window-modify-width-right 0.1"
-"Mod+Alt+Up" = "window-modify-height-down -0.1"
-"Mod+Alt+Down" = "window-modify-height-down 0.1"
+"Mod+Alt+Left" = "window-modify-width-right -0.01"
+"Mod+Alt+Right" = "window-modify-width-right 0.01"
+"Mod+Alt+Up" = "window-modify-height-down -0.01"
+"Mod+Alt+Down" = "window-modify-height-down 0.01"
 "Mod+V" = "window-toggle-floating"
 "Mod+F" = "window-toggle-fullscreen"
 "Mod+Z" = "spawn noctalia msg screenshot-region"

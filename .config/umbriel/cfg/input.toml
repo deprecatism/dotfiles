@@ -19,4 +19,4 @@ hardware_cursor = true
 hide_when_typing = false
 
 [input.focus]
-follows_mouse = true
+follows_mouse = "always"

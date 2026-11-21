@@ -1,0 +1,10 @@
+[output."eDP-1"]
+scale = 1.25
+vrr = "always"
+workspace_axis = "vertical"
+
+[output."eDP-2"]
+scale = 1.25
+vrr = "always"
+tearing = true
+cyclic_workspaces = true

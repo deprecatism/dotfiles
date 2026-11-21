@@ -1,12 +1,15 @@
 [include]
 files = [
-  "cfg/animation.toml",
+  "cfg/appearance.toml",
   "cfg/autostart.toml",
   "cfg/display.toml",
   "cfg/input.toml",
   "cfg/keybinds.toml",
   "cfg/layout.toml",
 ]
+
+[include.optional]
+files = []
 
 [general]
 xwayland_native_resolution = true

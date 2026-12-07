@@ -1,9 +1,9 @@
 [keybinds]
 "Mod+Q" = "spawn kitty"
 "Mod+R" = "spawn noctalia msg panel-toggle launcher"
-"Mod+W" = "spawn brave-origin"
-"Mod+E" = "spawn kitty yazi"
-"Alt+Tab" = "spawn noctalia msg window-switcher"
+"Mod+W" = "spawn firefox"
+"Mod+E" = "spawn luciole"
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
 "XF86Mail" = "spawn thunderbird"
 "XF86Launch1" = "spawn rog-control-centre"
 "XF86AudioRaiseVolume" = "spawn amixer set Master 1%+"
@@ -47,7 +47,6 @@
 "Mod+Shift+8" = "column-move-to-workspace 8"
 "Mod+Shift+9" = "column-move-to-workspace 9"
 "Mod+Tab" = "workspace-focus-last"
-"Mod+MouseRight" = "layout-scroll-drag"
 "Mod+Shift+F" = "window-toggle-maximize"
 "Mod+Shift+C" = "column-center"
 "Mod+Alt+Left" = "window-modify-width-right -0.01"
@@ -56,8 +55,9 @@
 "Mod+Alt+Down" = "window-modify-height-down 0.01"
 "Mod+V" = "window-toggle-floating"
 "Mod+F" = "window-toggle-fullscreen"
-"Mod+Z" = "spawn noctalia msg screenshot-region"
-"Mod+Alt+Z" = "spawn noctalia msg screenshot-fullscreen"
+"Mod+Z" = { action = "spawn noctalia msg screenshot-region", allow_when_locked = true }
+"Mod+Shift+Z" = { action = "spawn noctalia msg screenshot-window", allow_when_locked = true }
+"Mod+Alt+Z" = { action = "spawn noctalia msg screenshot-fullscreen", allow_when_locked = true }
 
 [hot_corners.top_left]
 enabled = true

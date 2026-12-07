@@ -6,3 +6,6 @@ workspace_axis = "vertical"
 [output."eDP-2"]
 scale = 1.25
 vrr = "always"
+bit_depth = 10
+direct_scanout = true
+cyclic_workspaces = true

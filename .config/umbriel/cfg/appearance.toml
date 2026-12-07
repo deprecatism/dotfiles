@@ -6,10 +6,7 @@ corner_radius = 10
 drag_opacity = 0.9
 
 [appearance.blur]
-enabled = true
-optimized = true
-passes = 2
-radius = 5
+enabled = false
 
 [appearance.shadow]
 enabled = false

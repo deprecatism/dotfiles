@@ -1,2 +1,5 @@
 [general]
-autostart = ["DRI_PRIME=1 noctalia"]
+autostart = [
+  "./$HOME/scripts/keepass_startup.sh",
+  "sleep 5 && DRI_PRIME=1 noctalia",
+]

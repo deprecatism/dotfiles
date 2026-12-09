@@ -7,3 +7,6 @@ default_floating_size_px = { width = 1080, height = 920 }
 match.app_id = "^dev.noctalia.UmbrielSharePicker$"
 default_floating = true
 default_floating_size_px = { width = 1080, height = 920 }
+
+[[window_rule]]
+blur = true

@@ -6,7 +6,18 @@ corner_radius = 10
 drag_opacity = 0.9
 
 [appearance.blur]
-enabled = false
+enabled = true
+client_requests = true
+optimized = true
+passes = 2
+radius = 5
+noise = 0.02
+brightness = 1
+contrast = 0.9
+saturation = 1.1
 
 [appearance.shadow]
-enabled = false
+enabled = true
+softness = 10
+offset_x = 0
+offset_y = 0

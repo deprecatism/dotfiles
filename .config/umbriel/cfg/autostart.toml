@@ -1,5 +1,5 @@
 [general]
 autostart = [
   "$HOME/scripts/keepass_startup.sh",
-  "sleep 3 && noctalia",
+  "noctalia",
 ]

@@ -1,0 +1,37 @@
+[workspaces]
+  back_and_forth      = true
+  cross_output_switch = "focus"
+  empty_above         = false
+
+[[scratchpad]]
+  layout.mode   = "dwindle"
+  layout.struts = { left = 100, right = 100, top = 50, bottom = 50 }
+  name          = "music"
+
+[keybinds]
+  "Mod+1" = "workspace-switch --index 1"
+  "Mod+2" = "workspace-switch --index 2"
+  "Mod+3" = "workspace-switch --index 3"
+  "Mod+4" = "workspace-switch --index 4"
+  "Mod+5" = "workspace-switch --index 5"
+  "Mod+6" = "workspace-switch --index 6"
+  "Mod+7" = "workspace-switch --index 7"
+  "Mod+8" = "workspace-switch --index 8"
+  "Mod+9" = "workspace-switch --index 9"
+
+  "Mod+Shift+1" = "column-move-to-workspace --index 1"
+  "Mod+Shift+2" = "column-move-to-workspace --index 2"
+  "Mod+Shift+3" = "column-move-to-workspace --index 3"
+  "Mod+Shift+4" = "column-move-to-workspace --index 4"
+  "Mod+Shift+5" = "column-move-to-workspace --index 5"
+  "Mod+Shift+6" = "column-move-to-workspace --index 6"
+  "Mod+Shift+7" = "column-move-to-workspace --index 7"
+  "Mod+Shift+8" = "column-move-to-workspace --index 8"
+  "Mod+Shift+9" = "column-move-to-workspace --index 9"
+
+  "Mod+Shift+WheelDown" = { action = "column-move-to-workspace-next", repeat = false, cooldown_ms = 250 }
+  "Mod+Shift+WheelUp"   = { action = "column-move-to-workspace-previous", repeat = false, cooldown_ms = 250 }
+  "Mod+WheelDown"       = { action = "workspace-next", repeat = false, cooldown_ms = 250 }
+  "Mod+WheelUp"         = { action = "workspace-previous", repeat = false, cooldown_ms = 250 }
+
+  "Mod+S" = "scratchpad-toggle music"

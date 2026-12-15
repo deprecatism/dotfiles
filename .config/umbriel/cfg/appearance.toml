@@ -1,23 +1,26 @@
 [appearance]
-prefer_no_csd = true
-border_width = 0
-outer_border_width = 0
-corner_radius = 10
-drag_opacity = 0.9
+  border_width       = 0
+  corner_radius      = 25
+  drag_opacity       = 0.9
+  outer_border_width = 0
+  prefer_no_csd      = true
 
-[appearance.blur]
-enabled = true
-client_requests = true
-optimized = true
-passes = 2
-radius = 5
-noise = 0.02
-brightness = 1
-contrast = 0.9
-saturation = 1.1
+  [appearance.blur]
+    brightness      = 0.95
+    client_requests = true
+    contrast        = 1
+    enabled         = true
+    noise           = 0.1
+    optimized       = true
+    radius          = 5
+    saturation      = 1
 
-[appearance.shadow]
-enabled = true
-softness = 10
-offset_x = 0
-offset_y = 0
+  [appearance.shadow]
+    enabled  = true
+    offset_x = 0
+    offset_y = 0
+    softness = 10
+
+  [appearance.tab_bar]
+    font  = "PingFang HK"
+    style = "titles"

@@ -1,20 +1,25 @@
 [input]
-middle_click_paste = false
+  middle_click_paste = false
 
-[input.keyboard]
-layout = "us"
-numlock_toggle = true
+  [input.keyboard]
+    layout = "us"
 
-[input.touchpad]
-tap = true
-natural_scroll = true
+  [input.touchpad]
+    natural_scroll = true
+    tap            = true
 
-[input.mouse]
-sensitivity = -0.5
+  [input.mouse]
+    accel_profile = "flat"
+    sensitivity   = 0
 
-[input.cursor]
-hardware_cursor = true
-hide_when_typing = false
+  [input.cursor]
+    hardware_cursor  = true
+    hide_when_typing = false
 
-[input.focus]
-follows_mouse = "always"
+  [input.focus]
+    follows_mouse = "always"
+
+  [input.drag_edge_scroll]
+    delay_ms     = 0
+    enabled      = true
+    trigger_zone = 100

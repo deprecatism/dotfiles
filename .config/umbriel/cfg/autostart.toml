@@ -1,5 +1,6 @@
 [general]
-autostart = [
-  "$HOME/scripts/keepass_startup.sh",
-  "noctalia",
-]
+  autostart = [
+    "$HOME/scripts/keepass_startup.sh",
+    "$HOME/scripts/notification_hooks.sh",
+    "sleep 3 && noctalia",
+  ]

@@ -1,18 +1,10 @@
 [layout]
-mode = "scrolling"
-gap = 5
+  gap  = 5
+  mode = "scrolling"
 
-[layout.scrolling]
-center_focused = "always"
-default_extent_fraction = 0.975
-
-[overview]
-zoom = 0.5
-background_blur = false
-workspace_wallpaper = false
-shortcuts = false
-
-[colors.overview]
-background_tint = "#00000000"
-workspace_background = "#00000000"
-badge = "#00000000"
+  [layout.scrolling]
+    center_focused            = "always"
+    center_on_overview_select = false
+    center_underfull_strip    = true
+    default_extent_fraction   = 0.9
+    scroll_step               = 60

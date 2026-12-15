@@ -1,0 +1,15 @@
+[[window_rule]]
+  blur = true
+
+[[window_rule]]
+  default_floating         = true
+  default_floating_size_px = { width = 1080, height = 920 }
+  match.app_id             = "^dev.noctalia.UmbrielSharePicker$"
+
+[[window_rule]]
+  default_scratchpad = "music"
+  match.app_id       = "spotifast"
+
+[[window_rule]]
+  block_capture = true
+  match.app_id  = "^thunderbird|keepassxc$"

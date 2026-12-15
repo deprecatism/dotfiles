@@ -11,3 +11,4 @@
 .config/yazi/flavors/noctalia.yazi/
 .config/umbriel/noctalia.toml
 scripts/zipline-script-file.sh
+.config/luciole/colors.toml

@@ -1,0 +1,27 @@
+[overview]
+  background_blur     = false
+  close_buttons       = false
+  shortcuts           = true
+  titles              = false
+  workspace_wallpaper = false
+  zoom                = 0.5
+
+  [overview.spread]
+    all_outputs    = true
+    all_workspaces = true
+    # workspace_strip = true
+
+[colors.overview]
+  background_tint      = "#00000000"
+  badge                = "#00000000"
+  workspace_background = "#FFFFFF05"
+
+[hot_corners.top_left]
+  action   = "overview-toggle"
+  delay_ms = 0
+  enabled  = true
+
+[hot_corners.top_right]
+  action   = "overview-toggle spread"
+  delay_ms = 0
+  enabled  = true
